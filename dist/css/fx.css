@@ -1,0 +1,101 @@
+/* Efek interaktif. Tampilan dasar ada di src/input.css. */
+section { overflow-x: clip; }
+.fx-hide, [hidden] { display: none !important; }
+
+/* ---------- Logo ---------- */
+.logo { display: grid; place-items: center; background: var(--logo); color: var(--glyph); cursor: pointer; }
+.logo svg { width: 54%; height: 54%; fill: currentColor; pointer-events: none; }
+
+/* ---------- Hero ---------- */
+#home { isolation: isolate; overflow: hidden; }
+#fx-orbit .logo { position: absolute; left: 50%; top: 62%; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 15px; will-change: transform; }
+@media (max-width: 640px) { #fx-orbit .logo { width: 42px; height: 42px; margin: -21px 0 0 -21px; border-radius: 12px; } }
+
+/* ---------- Keterangan kecil di dekat elemen ---------- */
+#fx-tip { position: fixed; left: 0; top: 0; z-index: 70; max-width: 260px; padding: .55rem .8rem; border-radius: 10px; background: #fff; color: #1c1616; border: 1px solid #d8d1ce; font-size: .9375rem; line-height: 1.4; opacity: 0; visibility: hidden; transition: opacity .15s, visibility 0s .15s; pointer-events: none; }
+#fx-tip.on { opacity: 1; visibility: visible; transition-delay: 0s; }
+#fx-tip b { display: block; font-weight: 600; }
+
+/* ---------- Project ---------- */
+.rfid { display: grid; gap: 10px; grid-template-columns: 1fr 1fr; }
+.rfid button { overflow: hidden; border-radius: 12px; background: #f5f2f0; }
+.rfid img { width: 100%; height: 100%; object-fit: cover; }
+.rfid-dash { grid-column: 1 / -1; order: -1; border: 1px solid #e8e3e1; }
+.rfid-install { grid-row: span 2; }
+@media (min-width: 768px) {
+  .rfid { gap: 14px; grid-template-columns: 1fr 1fr 1.24fr; aspect-ratio: 1176 / 660; grid-template-rows: 1.32fr 1fr; }
+  .rfid button { min-height: 0; border-radius: 16px; }
+  .rfid-install { grid-row: 1 / -1; }
+  .rfid-dash { grid-column: 2 / -1; order: 0; }
+  .rfid-dash img { object-position: left top; }
+}
+[data-zoom] { cursor: zoom-in; }
+.rfid img, .shot { transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+.rfid button:hover img, .tile:hover .shot { transform: scale(1.03); }
+.shot { width: 86%; height: auto; border-radius: 10px; }
+
+.phones img { position: absolute; top: 14%; width: 31%; height: auto; transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+.phones img:nth-child(1) { left: 8%; transform: translateY(16%); }
+.phones img:nth-child(2) { left: 34.5%; z-index: 1; }
+.phones img:nth-child(3) { right: 8%; transform: translateY(16%); }
+.phones:hover img:nth-child(1) { transform: translateY(4%) rotate(-5deg); }
+.phones:hover img:nth-child(2) { transform: translateY(-4%); }
+.phones:hover img:nth-child(3) { transform: translateY(4%) rotate(5deg); }
+
+#fx-steps { width: 100%; padding: 0 9%; color: #fff; font-size: clamp(1.5rem, 3.3vw, 2.75rem); font-weight: 500; letter-spacing: -.035em; line-height: 1.28; }
+#fx-steps li { opacity: .42; transition: opacity .4s, transform .4s; }
+#fx-steps li.now { opacity: 1; transform: translateX(.35em); }
+@media (max-width: 767px) { #fx-steps { font-size: 1.75rem; } }
+
+/* ---------- Gambar diperbesar ---------- */
+#fx-zoom { max-width: none; max-height: none; width: 100vw; height: 100dvh; padding: 0; background: transparent; }
+#fx-zoom::backdrop { background: rgb(28 22 22 / .88); }
+#fx-zoom button { display: grid; place-items: center; width: 100%; height: 100%; padding: 1rem; cursor: zoom-out; }
+#fx-zoom img { max-width: 100%; max-height: calc(100dvh - 2rem); border-radius: 12px; }
+::view-transition-group(zoom) { animation-duration: .38s; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
+::view-transition-old(zoom), ::view-transition-new(zoom) { height: 100%; object-fit: cover; }
+
+/* ---------- Simulator API ---------- */
+.ep { display: flex; align-items: center; width: 100%; min-height: 46px; padding: 0 1rem; text-align: left; border-radius: 10px; font: 400 .9375rem/1 "JetBrains Mono", Consolas, monospace; color: #fff; transition: background .15s; }
+.ep b { flex: 0 0 4.6rem; font-weight: 400; color: #b5aaa8; }
+.ep:hover { background: rgb(255 255 255 / .08); }
+.ep[aria-pressed="true"] { background: rgb(255 255 255 / .16); }
+#api :focus-visible { outline-color: #fff; }
+#fx-flow { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); padding: 2rem 0 1.5rem; border-bottom: 1px solid rgb(255 255 255 / .15); }
+.node { position: relative; padding-top: 2rem; text-align: center; font-size: .9375rem; color: #b5aaa8; transition: color .2s; }
+.node::before { content: ""; position: absolute; left: 50%; top: 0; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: #151010; border: 2px solid #857b79; transition: background .2s, border-color .2s, transform .2s; }
+.node.hit { color: #fff; }
+.node.hit::before { background: #fff; border-color: #fff; }
+.node.bad { color: #ff9a86; }
+.node.bad::before { background: #ff6a4d; border-color: #ff6a4d; transform: scale(1.5); }
+#fx-line { position: absolute; left: 12.5%; right: 12.5%; top: calc(2rem + 6px); height: 2px; background: rgb(255 255 255 / .2); }
+#fx-packet { position: absolute; left: 0; top: calc(2rem - 1px); width: 34px; height: 16px; margin-left: -17px; border-radius: 8px; background: #fff; opacity: 0; z-index: 2; }
+#fx-packet.bad { background: #ff6a4d; }
+#fx-term { min-height: 320px; padding: 1.75rem; font: 400 .9375rem/1.75 "JetBrains Mono", Consolas, monospace; }
+#fx-term pre { margin-top: .75rem; font: inherit; white-space: pre-wrap; overflow-wrap: anywhere; color: #f6ddb0; }
+#fx-term pre i { font-style: normal; color: #b5aaa8; }
+#fx-term .btn { font-family: "Host Grotesk", system-ui, sans-serif; }
+#fx-status { color: #b5aaa8; }
+#fx-status.ok { color: #9fdcb5; }
+#fx-status.err { color: #ff9a86; }
+
+/* ---------- Kolam logo ---------- */
+#fx-pit { position: relative; height: 420px; border-radius: 24px; background: #f5f2f0; overflow: hidden; user-select: none; -webkit-user-select: none; }
+#fx-pit .logo { position: absolute; left: 0; top: 0; width: var(--d); height: var(--d); border-radius: 50%; touch-action: none; cursor: grab; will-change: transform; }
+#fx-pit .logo:active { cursor: grabbing; }
+
+/* ---------- Bug ---------- */
+.fx-host { position: relative; }
+.bug { position: absolute; left: 0; top: 0; z-index: 6; width: 44px; height: 44px; display: grid; place-items: center; cursor: pointer; will-change: transform; }
+.bug svg { width: 26px; height: 26px; overflow: visible; }
+.bug .leg { stroke: #1c1616; stroke-width: 1.5; stroke-linecap: round; fill: none; transform-origin: 12px 13px; animation: leg .14s linear infinite alternate; }
+.bug .leg.b { animation-direction: alternate-reverse; }
+@keyframes leg { from { transform: rotate(-6deg); } to { transform: rotate(6deg); } }
+#fx-bugs { position: fixed; right: 1rem; bottom: 1rem; z-index: 60; min-height: 40px; padding: 0 1rem; border-radius: 999px; background: #fff; border: 1px solid #d8d1ce; font-size: .9375rem; font-weight: 500; transition: border-color .15s; }
+#fx-bugs:hover { border-color: #1c1616; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bug .leg { animation: none; }
+  #fx-pit { height: auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; padding: 2rem; }
+  #fx-pit .logo { position: static; cursor: pointer; touch-action: auto; }
+}

@@ -1,33 +1,29 @@
-//Navbar fixed
-window.onscroll = function(){
-    const header = document.querySelector('header');
-    const fixedNav = header.offsetTop;
-
-    if(window.pageYOffset>fixedNav){
-        header.classList.add('navbar-fixed');
-    }else{
-        header.classList.remove('navbar-fixed');
-    }
-};
-
-//Hamburger
+// Menu HP
 const hamburger = document.querySelector('#hamburger');
 const navMenu = document.querySelector('#nav-menu');
 
-hamburger.addEventListener('click',function(){
-    hamburger.classList.toggle('hamburger-active');
-    navMenu.classList.toggle('hidden');
+const setMenu = (open) => {
+    navMenu.classList.toggle('hidden', !open);
+    hamburger.setAttribute('aria-expanded', String(open));
+    hamburger.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+};
+
+hamburger.addEventListener('click', () => setMenu(navMenu.classList.contains('hidden')));
+navMenu.addEventListener('click', (event) => {
+    if (event.target.closest('a')) setMenu(false);
+});
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && hamburger.getAttribute('aria-expanded') === 'true') {
+        setMenu(false);
+        hamburger.focus();
+    }
 });
 
-// Event listener untuk menu navigasi klik
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-
-        // Menambahkan animasi scroll ke bagian yang sesuai
-        document.querySelector(this.getAttribute('href')).scrollIntoView({
-            behavior: 'smooth',
-            block: 'start'
-        });
-    });
+// Form kontak: buka aplikasi email dengan pesan yang sudah terisi
+document.querySelector('#contact-form').addEventListener('submit', (event) => {
+    event.preventDefault();
+    const data = new FormData(event.currentTarget);
+    const subject = encodeURIComponent(`Pesan dari ${data.get('name')}`);
+    const body = encodeURIComponent(data.get('message'));
+    window.location.href = `mailto:bhanuazizi0407@gmail.com?subject=${subject}&body=${body}`;
 });

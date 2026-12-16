@@ -2,26 +2,19 @@
 module.exports = {
   content: ['index.html'],
   theme: {
-    container: {
-      center : true,
-      padding : '16px',
-    },
-
     extend: {
-      colors:{
-        primary : '#3B3030',
-        latar : '#FFF0D1',
-        secondary : '#64748b',
-        dark : '#0f172a',
-        navtext:'#9E7F7F',
-        skil:'#F9E2A7'
+      fontFamily: {
+        sans: ['"Host Grotesk"', 'system-ui', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'Consolas', 'monospace'],
       },
-      
-      screens : {
-        '2xl' : '1320px',
-      }
+      colors: {
+        ink: '#1c1616',    // teks utama dan section gelap
+        soft: '#6b6160',   // teks pendukung
+        faint: '#948a88',  // bagian kedua judul besar
+        line: '#e8e3e1',   // garis tipis
+        brand: '#7b1e34',  // maroon almamater
+      },
     },
   },
   plugins: [],
 }
-

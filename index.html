@@ -1,590 +1,345 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portofolio Bhanu</title>
+    <title>Bhanu Azizi | QA &amp; Software Engineer</title>
+    <meta name="description" content="Portofolio Bhanu Azizi, Software Quality Assurance dan Software Engineer. Berpengalaman di manual testing, API testing, UAT, dan backend development dengan Node.js." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <link href="src/output.css" rel="stylesheet" />
+    <link href="dist/css/fx.css" rel="stylesheet" />
 </head>
 
-<body>
+<body class="bg-white font-sans text-ink antialiased">
     <!-- Header Start -->
-    <header class="bg-transparent absolute top-0 left-0 w-full flex items-center z-10">
-        <div class="container">
-            <div class="flex items-center justify-between relative">
-                <div class="px-4">
-                    <a href="#home" class="font-bold text-lg text-primary block py-6">Bhanu Azizi</a
-            >
-          </div>
-          <div class="flex items-center px-4">
-            <button
-              id="hamburger"
-              name="hamburger"
-              type="button"
-              class="block absolute right-4 lg:hidden"
-            >
-              <span
-                class="hamburger-line transition duration-300 ease-in-out origin-top-left"
-              ></span>
-              <span
-                class="hamburger-line transition duration-300 ease-in-out"
-              ></span>
-              <span
-                class="hamburger-line transition duration-300 ease-in-out origin-bottom-left"
-              ></span>
+    <header class="sticky top-0 z-50 border-b border-line bg-white">
+        <div class="wrap relative flex h-16 items-center justify-between">
+            <a href="#home" class="text-[17px] font-semibold tracking-tight">Bhanu Azizi</a>
+
+            <button id="hamburger" type="button" aria-label="Buka menu" aria-controls="nav-menu" aria-expanded="false" class="-mr-2 grid h-11 w-11 place-items-center lg:hidden">
+                <span class="hamburger" aria-hidden="true"></span>
             </button>
 
-            <nav
-              id="nav-menu"
-              class="hidden absolute py-5 bg-white shadow-lg rounded-lg max-w-[250px] w-full right-4 top-full lg:block lg:static lg:bg-transparent lg:max-w-full lg:shadow-none lg:rounded-none"
-            >
-              <ul class="block lg:flex">
-                <li class="group">
-                  <a
-                    href="#home"
-                    class="text-base text-dark py-2 mx-8 flex group-hover:text-navtext"
-                    >Beranda</a
-                  >
-                </li>
-                <li class="group">
-                  <a
-                    href="#about"
-                    class="text-base text-dark py-2 mx-8 flex group-hover:text-navtext"
-                    >Tentang Saya</a
-                  >
-                </li>
-                <li class="group">
-                  <a
-                    href="#portfolio"
-                    class="text-base text-dark py-2 mx-8 flex group-hover:text-navtext"
-                    >Portfolio</a
-                  >
-                </li>
-                <li class="group">
-                  <a
-                    href="#skills"
-                    class="text-base text-dark py-2 mx-8 flex group-hover:text-navtext"
-                    >Skills</a
-                  >
-                </li>
-                <li class="group">
-                  <a
-                    href="#contact"
-                    class="text-base text-dark py-2 mx-8 flex group-hover:text-navtext"
-                    >Contact</a
-                  >
-                </li>
-              </ul>
+            <nav id="nav-menu" aria-label="Navigasi utama" class="absolute inset-x-0 top-full hidden border-b border-line bg-white px-5 pb-6 pt-2 lg:static lg:flex lg:items-center lg:gap-8 lg:border-0 lg:p-0">
+                <a href="#about" class="nav-link">Tentang Saya</a>
+                <a href="#experience" class="nav-link">Pengalaman</a>
+                <a href="#portfolio" class="nav-link">Project</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#contact" class="btn btn-dark mt-4 lg:mt-0">Hubungi saya</a>
             </nav>
-          </div>
         </div>
-      </div>
     </header>
     <!-- Header End -->
 
-    <!-- Hero Section Start -->
-    <section id="home" class="pt-36">
-      <div class="container">
-        <div class="flex flex-wrap">
-          <div class="w-full self-center px-4 lg:w-1/2">
-            <h1 class="text-base font-semibold text-primary md:text-xl">
-              Halo Semua👋, saya
-              <span class="block font-bold text-dark text-4xl mt-1 lg:text-5xl"
-                >Bhanu Azizi</span
-              >
-            </h1>
-            <h2 class="font-medium text-secondary text-lg lg:text-2xl mb-5">
-              Web Developer
-            </h2>
-            <p class="font-medium text-secondary mb-10 leading-relaxed">
-              Saya menyukai
-              <span class="text-dark font-bold">Cloud Computing</span> dan
-              <span class="text-dark font-bold">Software Engineering</span>,
-              khususnya di bidang
-              <span class="text-dark font-bold">Backend Development</span>.
-            </p>
+    <main>
+        <!-- Hero Section Start -->
+        <section id="home" class="border-b border-line">
+            <div class="wrap grid lg:min-h-[660px] lg:grid-cols-[1.15fr_1fr]">
+                <div class="relative z-30 self-center pb-6 pt-16 lg:py-24">
+                    <h1 class="text-[2.6rem] font-medium leading-[1.04] tracking-[-0.045em] sm:text-6xl lg:text-[min(5vw,4.1rem)]">
+                        Bhanu Azizi menguji software,
+                        <span class="block text-faint">dan membangunnya.</span>
+                    </h1>
+                    <p class="mt-7 max-w-[34rem] text-lg leading-relaxed text-soft">
+                        Software QA dan Software Engineer. Saat ini menguji sistem ERP
+                        di PT Jababeka Infrastruktur, dengan latar belakang backend
+                        development memakai Node.js.
+                    </p>
+                    <div class="mt-9 flex flex-wrap gap-3">
+                        <a href="dist/cv/CV_Bhanu_Azizi.pdf" target="_blank" class="btn btn-dark btn-lg">Lihat CV</a>
+                        <a href="#portfolio" class="btn btn-light btn-lg">Lihat project</a>
+                    </div>
+                </div>
 
-            <a
-              href="https://drive.google.com/file/d/1XdFKLI9pGpf2EnzLTsUXwQxK1rAIfsBO/view?usp=sharing"
-              target="_blank"
-              class="text-base font-semibold text-latar bg-primary py-3 px-8 rounded-full hover:shadow-lg hover:opacity-80 transition duration-300 ease-in-out"
-              >CV Saya 📑</a
-            >
-          </div>
-          <div class="w-full self-end px-4 lg:w-1/2">
-            <div class="relative mt-10 lg:mt-0 lg:right-0">
-              <img
-                src="dist/img/bhanu2.png"
-                alt="Bhanu Azizi"
-                class="max-w-full mx-auto"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- Hero Section End -->
-
-    <!-- About Section Start -->
-    <section id="about" class="pt-36 pb-32 bg-latar">
-      <div class="container">
-        <div class="flex flex-wrap">
-          <div class="w-full px-4 mb-10 lg:w-1/2">
-            <h4 class="font-bold uppercase text-primary text-lg mb-3 pt-1">
-              Tentang Saya
-            </h4>
-            <h2 class="font-bold text-dark text-3xl mb-5 max-w-md lg:text-4xl">
-              Pengembang Perangkat Lunak
-            </h2>
-            <p
-              class="font-medium text-base text text-justify text-secondary max-w-xl lg:text-lg"
-            >
-              Saya adalah mahasiswa Informatika di Universitas Singaperbangsa
-              Karawang. Termotivasi untuk terus belajar dan mengembangkan diri,
-              saya memiliki minat yang kuat di bidang cloud computing, dan
-              pengembangan web. Saya memiliki pengalaman praktis dalam
-              pengembangan web, termasuk proyek internship di Mahkamah Agung
-              Indonesia di mana saya mengembangkan aplikasi berbasis web
-              menggunakan PHP, JavaScript, dan Bootstrap. Saya juga telah
-              menyelesaikan program Samsung Innovation Campus Batch 5 (Python,
-              IoT, AI) dan Bangkit Academy (Cloud Computing). Saya fasih
-              berbahasa Indonesia dan memiliki kemampuan dasar berbahasa
-              Inggris.
-            </p>
-          </div>
-          <div class="w-full px-4 lg:w-1/2">
-            <h3 class="font-semibold text-dark text-2xl mb-4 lg:pt-24">
-              Mari Berteman
-            </h3>
-            <p class="font-medium text-base text-secondary mb-6 lg:text-lg">
-              Terbuka untuk kolaborasi dalam proyek pengembangan web. Hubungi
-              saya jika Anda memiliki ide menarik!
-            </p>
-            <div class="flex items-center">
-              <!-- Instagram  -->
-              <a
-                href="https://instagram.com/bhanuazz/"
-                target="_blank"
-                class="w-9 h-9 mr-3 rounded-full flex justify-center items-center border border-slate-300 hover:border-primary hover:bg-primary hover:text-white"
-              >
-                <svg
-                  role="img"
-                  width="20"
-                  viewBox="0 0 24 24"
-                  xmlns="http://www.w3.org/2000/svg"
-                  class="fill-current"
-                >
-                  <title>Instagram</title>
-                  <path
-                    d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"
-                  />
-                </svg>
-              </a>
-                    <!-- Email -->
-                    <a href="mailto:bhanuazizi0407@gmail.com" target="_blank" class="w-9 h-9 mr-3 rounded-full flex justify-center items-center border border-slate-300 hover:border-primary hover:bg-primary hover:text-white">
-                        <svg role="img" width="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="fill-current">
-                  <title>Gmail</title>
-                  <path
-                    d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"
-                  />
-                </svg>
-                    </a>
-                    <!-- Linkedin -->
-                    <a href="https://linkedin.com/in/bhanuazizi/" target="_blank" class="w-9 h-9 mr-3 rounded-full flex justify-center items-center border border-slate-300 hover:border-primary hover:bg-primary hover:text-white">
-                        <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="25" viewBox="0 0 30 30" class="fill-current">
-                  <title>Linkedin</title>
-                  <path
-                    d="M24,4H6C4.895,4,4,4.895,4,6v18c0,1.105,0.895,2,2,2h18c1.105,0,2-0.895,2-2V6C26,4.895,25.105,4,24,4z M10.954,22h-2.95 v-9.492h2.95V22z M9.449,11.151c-0.951,0-1.72-0.771-1.72-1.72c0-0.949,0.77-1.719,1.72-1.719c0.948,0,1.719,0.771,1.719,1.719 C11.168,10.38,10.397,11.151,9.449,11.151z M22.004,22h-2.948v-4.616c0-1.101-0.02-2.517-1.533-2.517 c-1.535,0-1.771,1.199-1.771,2.437V22h-2.948v-9.492h2.83v1.297h0.04c0.394-0.746,1.356-1.533,2.791-1.533 c2.987,0,3.539,1.966,3.539,4.522V22z"
-                  ></path>
-                </svg>
-                    </a>
-                    <!-- Github -->
-                    <a href="https://github.com/BhanuAzizi" target="_blank" class="w-9 h-9 mr-3 rounded-full flex justify-center items-center border border-slate-300 hover:border-primary hover:bg-primary hover:text-white">
-                        <svg role="img" width="21" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="fill-current">
-                  <title>GitHub</title>
-                  <path
-                    d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
-                  />
-                </svg>
-                    </a>
+                <div id="fx-orbit" class="relative mx-auto w-full max-w-[620px] self-end">
+                    <img src="dist/img/bhanu.png" alt="Bhanu Azizi" width="1000" height="1000" class="relative z-10 mx-auto -mt-[12%] block w-full select-none" draggable="false" />
                 </div>
             </div>
-        </div>
-        </div>
+        </section>
+        <!-- Hero Section End -->
+
+        <!-- About Section Start -->
+        <section id="about" class="py-20 lg:py-32">
+            <div class="wrap split">
+                <h2 class="title">Tentang saya</h2>
+                <div>
+                    <p class="max-w-[46rem] text-2xl leading-[1.4] tracking-[-0.015em] lg:text-[1.75rem]">
+                        Saya merancang test case, mencari defect di sistem ERP, dan
+                        memimpin UAT bersama penggunanya. Latar belakang backend
+                        membantu saya memahami perilaku sistem dan bekerja dekat
+                        dengan developer.
+                    </p>
+                    <p class="mt-6 max-w-[46rem] text-lg leading-relaxed text-soft">
+                        Saya lulusan S1 Informatika UNSIKA dengan IPK 3.90, tinggal di
+                        Bekasi, dan sedang mendalami automation testing.
+                    </p>
+                </div>
+            </div>
         </section>
         <!-- About Section End -->
 
+        <!-- Experience Section Start -->
+        <section id="experience" class="pb-20 lg:pb-32">
+            <div class="wrap split">
+                <div class="lg:sticky lg:top-28 lg:self-start">
+                    <h2 class="title">Pengalaman</h2>
+                    <a href="dist/cv/CV_Bhanu_Azizi.pdf" target="_blank" class="link mt-4 inline-block text-lg">CV lengkap (PDF)</a>
+                </div>
+
+                <div>
+                    <article class="job">
+                        <p class="job-date">Agustus 2026 – Sekarang</p>
+                        <h3 class="job-role">Software Quality Assurance Intern</h3>
+                        <p class="job-org">PT Jababeka Infrastruktur</p>
+                        <p class="job-text">Menguji sistem ERP perusahaan, modul demi modul, dari kebutuhan bisnis sampai diterima penggunanya.</p>
+
+                        <dl class="modules">
+                            <div>
+                                <dt>Warehouse</dt>
+                                <dd>Goods Receipt, Quality Control, Store Requisition, Stock Opname, Inventory Adjustment, dan Stock List, termasuk akurasi stok di setiap transaksi.</dd>
+                                <dd class="modules-state">Berjalan</dd>
+                            </div>
+                            <div>
+                                <dt>Booking Car</dt>
+                                <dd>Modul yang akan saya uji selanjutnya.</dd>
+                                <dd class="modules-state">Berikutnya</dd>
+                            </div>
+                        </dl>
+
+                        <ul class="job-list">
+                            <li>Menyusun test case positif dan negatif serta test scenario. Draf awal dibantu AI tools, lalu tiap case saya tinjau terhadap alur kerja yang sebenarnya.</li>
+                            <li>Menguji alur approval secara end-to-end, dari pengajuan dan persetujuan Head of Department sampai serah terima.</li>
+                            <li>Memimpin UAT periode pengembangan pertama: mendemokan modul ke pengguna dan mengumpulkan masukan mereka.</li>
+                            <li>Melaporkan defect di ClickUp lengkap dengan langkah reproduksi, memantaunya sampai selesai, lalu retesting.</li>
+                        </ul>
+                    </article>
+
+                    <article class="job">
+                        <p class="job-date">September 2024 – Desember 2024</p>
+                        <h3 class="job-role">Cloud Computing Cohort</h3>
+                        <p class="job-org">Bangkit Academy, dipimpin Google bersama GoTo dan Traveloka</p>
+                        <p class="job-text">Membangun backend RESTful API untuk <a href="#antidot" class="link">Antidot</a>, aplikasi prediksi penyakit berbasis machine learning. Capstone ini masuk Top 50 tim Bangkit Product Track.</p>
+                    </article>
+
+                    <article class="job">
+                        <p class="job-date">Agustus 2024</p>
+                        <h3 class="job-role">Information Systems Development Intern</h3>
+                        <p class="job-org">Mahkamah Agung RI</p>
+                        <p class="job-text">Mengembangkan dan menguji <a href="#undian" class="link">aplikasi undian door prize</a> untuk HUT Mahkamah Agung ke‑79, mempresentasikannya ke stakeholder, lalu menyerahkannya ke staf Sistem Informasi untuk production deployment.</p>
+                    </article>
+
+                    <h3 class="mt-16 text-xl font-medium tracking-tight">Pendidikan dan organisasi</h3>
+                    <ul class="mt-5 border-t border-line">
+                        <li class="edu">
+                            <b>S1 Informatika, Universitas Singaperbangsa Karawang</b>
+                            <span>Lulus dengan IPK 3.90 / 4.00</span>
+                            <time>2022 – 2026</time>
+                        </li>
+                        <li class="edu">
+                            <b>Samsung Innovation Campus Batch 5</b>
+                            <span>Python, IoT, dan Artificial Intelligence, mencapai Stage 2</span>
+                            <time>2024</time>
+                        </li>
+                        <li class="edu">
+                            <b>HIMTIKA 2023 Anniversary</b>
+                            <span>Divisi Acara dan Koordinator Lapangan: proposal, anggaran, vendor, dan tim lapangan</span>
+                            <time>2023</time>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <!-- Experience Section End -->
+
         <!-- Portfolio Section Start -->
-        <section id="portfolio" class="pt-36 pb-16">
-            <div class="container">
-                <div class="w-full px-4">
-                    <div class="max-w-xl mx-auto text-center mb-16">
-                        <h4 class="font-semibold text-lg text-primary">Portfolio</h4>
-                        <h2 class="font-bold text-dark text-3xl mb-4">Project Terbaru</h2>
-                        <p class="font-medium text-md text-secondary">
-                            Saya terus berinovasi dalam mengembangkan solusi berkualitas yang mengutamakan efektivitas dan relevansi dengan kebutuhan klien. Dengan pendekatan berbasis data dan metodologi yang sistematis, saya berkomitmen untuk menciptakan produk yang memberikan
-                            dampak nyata dan solusi yang tepat guna dalam setiap proyek yang saya kerjakan.
-                        </p>
+        <section id="portfolio" class="border-t border-line py-20 lg:py-32">
+            <div class="wrap">
+                <h2 class="title">Project</h2>
+
+                <article class="mt-10 lg:mt-14">
+                    <div class="rfid">
+                        <button type="button" data-zoom class="rfid-install"><img src="dist/img/portfolio/rfid-install.webp" width="606" height="1080" loading="lazy" alt="Bhanu memasang perangkat RFID di pintu ruangan" /></button>
+                        <button type="button" data-zoom class="rfid-dash"><img src="dist/img/portfolio/rfid-dashboard.webp" width="1296" height="616" loading="lazy" alt="Dashboard log akses pintu" /></button>
+                        <button type="button" data-zoom><img src="dist/img/portfolio/rfid-device.webp" width="497" height="456" loading="lazy" alt="Rangkaian ESP32 dan pembaca RFID di sisi dalam pintu" /></button>
+                        <button type="button" data-zoom class="rfid-door"><img src="dist/img/portfolio/rfid-door.webp" width="482" height="390" loading="lazy" alt="Perangkat terpasang, dilihat dari luar ruangan" /></button>
+                    </div>
+                    <div class="mt-7 grid gap-x-12 gap-y-4 lg:grid-cols-2">
+                        <div>
+                            <h3 class="text-3xl font-medium tracking-[-0.03em] lg:text-4xl">RFID Door Lock Management System</h3>
+                            <p class="mt-2 text-lg text-soft">Full Stack &amp; IoT Developer, tugas akhir</p>
+                        </div>
+                        <div class="text-lg leading-relaxed">
+                            <p>Smart door lock untuk ruangan LPM UNSIKA. Kartu RFID dibaca ESP32, lalu akses pengguna, registrasi kartu, dan log pintu dikelola dari web lewat RESTful API. Saya mengujinya secara manual terhadap kebutuhan sistem.</p>
+                            <p class="mt-3 text-soft">React.js, Express.js, MySQL, ESP32, ESP32-CAM</p>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="mt-16 grid gap-x-6 gap-y-14 md:grid-cols-2 lg:mt-24 lg:gap-y-20">
+                    <article id="antidot" class="work">
+                        <div class="tile phones bg-[#0b57b8]">
+                            <img src="dist/img/portfolio/antidot-1.webp" width="272" height="579" loading="lazy" alt="Layar masuk Antidot" />
+                            <img src="dist/img/portfolio/antidot-3.webp" width="272" height="579" loading="lazy" alt="Beranda Antidot dengan menu diagnosis penyakit" />
+                            <img src="dist/img/portfolio/antidot-2.webp" width="272" height="579" loading="lazy" alt="Daftar antibiotik di Antidot" />
+                        </div>
+                        <h3>Antidot</h3>
+                        <p>Aplikasi mobile yang memprediksi penyakit dari gejala dan merekomendasikan penggunaan antibiotik. Top 50 Bangkit Product Track.</p>
+                        <p class="work-meta">Backend Developer. Node.js, Express.js, Axios, Flask</p>
+                    </article>
+
+                    <article class="work">
+                        <div class="tile bg-brand">
+                            <ol id="fx-steps" aria-label="Alur penerbitan dokumen di SABANA">
+                                <li>Masuk</li>
+                                <li>Verifikasi OTP email</li>
+                                <li>Cek role</li>
+                                <li>Dokumen terbit</li>
+                            </ol>
+                        </div>
+                        <h3>SABANA</h3>
+                        <p>Sistem sertifikat dan surat kehilangan Fasilkom UNSIKA. Saya membangun API untuk penerbitan Surat Kehilangan PKKMB dan sertifikat LKMM.</p>
+                        <p class="work-meta">Backend Developer. Node.js, Express.js, MySQL, diuji dengan Postman</p>
+                    </article>
+
+                    <article id="undian" class="work">
+                        <button type="button" data-zoom class="tile bg-[#17392c]"><img src="dist/img/portfolio/undian.webp" width="1858" height="922" loading="lazy" class="shot" alt="Layar undian nomor voucher HUT Mahkamah Agung ke-79" /></button>
+                        <h3>Undian Digital Mahkamah Agung</h3>
+                        <p>Undian voucher door prize untuk HUT Mahkamah Agung ke‑79, dari pengelolaan kode voucher sampai data pemenang.</p>
+                        <p class="work-meta">Information Systems Development Intern. PHP, JavaScript, Bootstrap, MySQL</p>
+                    </article>
+
+                    <article class="work">
+                        <a href="https://pulokalapa.com" target="_blank" rel="noopener" class="tile bg-[#3545c9]"><img src="dist/img/portfolio/Webdes_pulokalapa.png" width="1875" height="916" loading="lazy" class="shot" alt="Halaman depan Website Desa Pulokalapa" /></a>
+                        <h3>Website Desa Pulokalapa</h3>
+                        <p>Profil, berita, data penduduk, dan UMKM desa, dengan CRUD untuk admin. <a href="https://pulokalapa.com" target="_blank" rel="noopener" class="link">Buka pulokalapa.com</a></p>
+                        <p class="work-meta">HTML, CSS, PHP, MySQL</p>
+                    </article>
+                </div>
+
+                <a href="https://scratch.mit.edu/projects/861804412/" target="_blank" rel="noopener" class="group mt-16 grid grid-cols-[96px_1fr] items-center gap-5 border-y border-line py-5 sm:grid-cols-[140px_1fr_auto] lg:mt-24">
+                    <img src="dist/img/portfolio/23.png" width="1875" height="938" loading="lazy" alt="" class="rounded-lg" />
+                    <span>
+                        <b class="block text-lg font-medium tracking-tight">Space Shooter: UFO Clash!</b>
+                        <span class="text-soft">Game pembelajaran di Scratch, dari level Easy sampai Very Hard.</span>
+                    </span>
+                    <span class="col-start-2 font-medium underline decoration-line underline-offset-[6px] group-hover:text-brand sm:col-start-3">Main di Scratch</span>
+                </a>
+            </div>
+        </section>
+        <!-- Portfolio Section End -->
+
+        <!-- API Section Start -->
+        <section id="api" class="bg-ink py-24 text-white lg:py-36">
+            <div class="wrap">
+                <h2 class="title">Coba kirim request</h2>
+                <p class="mt-5 max-w-[36rem] text-lg leading-relaxed text-white/70">Pilih endpoint dan ikuti jalannya sampai ke database. Ini simulasi di browser Anda, jadi yang seharusnya gagal pun aman dicoba.</p>
+
+                <div id="fx-app" class="mt-12 grid overflow-hidden rounded-2xl border border-white/15 bg-[#151010] lg:mt-16 lg:grid-cols-[300px_1fr]">
+                    <div class="border-b border-white/15 p-3 lg:border-b-0 lg:border-r">
+                        <button type="button" class="ep" data-route="profile" aria-pressed="false"><b>GET</b>/profile</button>
+                        <button type="button" class="ep" data-route="projects" aria-pressed="false"><b>GET</b>/projects</button>
+                        <button type="button" class="ep" data-route="hire" aria-pressed="false"><b>POST</b>/hire</button>
+                        <button type="button" class="ep" data-route="admin" aria-pressed="false"><b>GET</b>/admin</button>
+                        <button type="button" class="ep" data-route="drop" aria-pressed="false"><b>DELETE</b>/production</button>
+                    </div>
+                    <div class="min-w-0">
+                        <div id="fx-flow" aria-hidden="true">
+                            <i id="fx-line"><i></i></i>
+                            <i id="fx-packet"></i>
+                            <span class="node">Client</span>
+                            <span class="node">REST API</span>
+                            <span class="node">Auth</span>
+                            <span class="node">MySQL</span>
+                        </div>
+                        <div id="fx-term">
+                            <p id="fx-status">Pilih endpoint</p>
+                            <pre id="fx-body"></pre>
+                            <a id="fx-hire" href="mailto:bhanuazizi0407@gmail.com?subject=Tawaran%20untuk%20Bhanu" class="btn btn-light mt-5" hidden>Kirim email</a>
+                            <p id="fx-said" class="sr-only" role="status"></p>
+                        </div>
                     </div>
                 </div>
+            </div>
+        </section>
+        <!-- API Section End -->
 
-                <div class="w-full px-4 flex flex-wrap justify-center xl:w-10/12 mx-auto">
-                    <div class="mb-12 p-4 md:w-1/2">
-                        <div class="rounded-md shadow-md overflow-hidden">
-                            <img src="dist/img/portfolio/21.png" alt="antidot" width="w-full" />
-                        </div>
-                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3">
-                            Antidot: Aplikasi Mobile Diagnostik Prediktif Gejala Penyakit
-                        </h3>
-                        <p class="font-medium text-base text-secondary">
-                            Antidot adalah aplikasi mobile untuk mendiagnosis dan memprediksi gejala penyakit. Saya berkontribusi di bagian backend dengan menggunakan Node.js, Express.js, Axios, dan Flask untuk pengolahan data dan integrasi sistem.
-                        </p>
+        <!-- Skills Section Start -->
+        <section id="skills" class="py-24 lg:py-36">
+            <div class="wrap">
+                <div class="flex flex-wrap items-end justify-between gap-6">
+                    <div>
+                        <h2 class="title">Skills</h2>
+                        <p class="mt-3 text-lg text-soft">Seret, lempar, atau klik logonya.</p>
                     </div>
-                    <div class="mb-12 p-4 md:w-1/2">
-                        <div class="rounded-md shadow-md overflow-hidden">
-                            <img src="dist/img/portfolio/22.png" alt="undian_hutma" width="w-full" />
-                        </div>
-                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3">
-                            Undian Digital Perayaan Mahkamah Agung ke-79
-                        </h3>
-                        <p class="font-medium text-base text-secondary">
-                            Aplikasi web undian untuk merayakan ulang tahun Mahkamah Agung RI ke-79, dibangun dengan PHP dan Bootstrap. Fitur utama mencakup pendaftaran peserta, undian otomatis, dan hasil real-time.
-                        </p>
+                    <button type="button" id="fx-flip" class="btn btn-light" aria-pressed="false">Balik gravitasi</button>
+                </div>
+                <div id="fx-pit" class="mt-10" role="group" aria-label="Teknologi yang saya pakai"></div>
+
+                <dl class="mt-16 border-t border-line">
+                    <div class="skill"><dt>Software testing</dt><dd>Manual testing, functional testing, test case design, test scenarios, defect reporting &amp; tracking, user acceptance testing, API testing dengan Postman, AI-assisted test case drafting</dd></div>
+                    <div class="skill"><dt>Pengujian ERP</dt><dd>Alur transaksi end-to-end, approval workflows, akurasi stok, inventory, quality control</dd></div>
+                    <div class="skill"><dt>Programming &amp; web</dt><dd>JavaScript, PHP, Python, Node.js, Express.js, RESTful API, React.js, Tailwind CSS, MySQL</dd></div>
+                    <div class="skill"><dt>Internet of Things</dt><dd>ESP32, RFID</dd></div>
+                    <div class="skill"><dt>Tools</dt><dd>ClickUp, Git, GitHub, Postman, Microsoft Office</dd></div>
+                    <div class="skill"><dt>Cara kerja</dt><dd>Komunikasi, presentasi, kerja tim, kepemimpinan, problem solving</dd></div>
+                    <div class="skill"><dt>Bahasa</dt><dd>Indonesia (fasih), Inggris (dasar)</dd></div>
+                </dl>
+            </div>
+        </section>
+        <!-- Skills Section End -->
+
+        <!-- Contact Section Start -->
+        <section id="contact" class="border-t border-line py-24 lg:py-36">
+            <div class="wrap grid gap-14 lg:grid-cols-[1.15fr_1fr] lg:gap-20">
+                <div>
+                    <h2 class="max-w-[10em] text-[2.75rem] font-medium leading-[1.02] tracking-[-0.045em] sm:text-6xl">Butuh QA yang paham backend?</h2>
+                    <p class="mt-6 max-w-[30rem] text-lg leading-relaxed text-soft">Saya terbuka untuk peluang kerja dan kolaborasi di bidang software testing maupun pengembangan perangkat lunak.</p>
+                    <ul class="mt-10 space-y-3 text-lg font-medium">
+                        <li><a class="link" href="mailto:bhanuazizi0407@gmail.com">bhanuazizi0407@gmail.com</a></li>
+                        <li><a class="link" href="https://wa.me/6281295275384" target="_blank" rel="noopener">WhatsApp</a></li>
+                        <li><a class="link" href="https://linkedin.com/in/bhanuazizi/" target="_blank" rel="noopener">LinkedIn</a></li>
+                        <li><a class="link" href="https://github.com/BhanuAzizi" target="_blank" rel="noopener">GitHub</a></li>
+                        <li><a class="link" href="https://instagram.com/bhanuazz/" target="_blank" rel="noopener">Instagram</a></li>
+                    </ul>
+                </div>
+
+                <form id="contact-form" class="space-y-6 self-end">
+                    <div>
+                        <label for="name" class="font-medium">Nama</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required class="field" />
                     </div>
-                    <div class="mb-12 p-4 md:w-1/2">
-                        <div class="rounded-md shadow-md overflow-hidden">
-                            <img src="dist/img/portfolio/23.png" alt="Space_shooter" width="w-full" />
-                        </div>
-                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3">
-                            Space Shooter : UFO Clash!
-                        </h3>
-                        <p class="font-medium text-base text-secondary">
-                            Proyek Space Shooter: UFO Clash ini merupakan bagian dari proses pembelajaran saya dalam pengembangan game menggunakan Scratch. Melalui game ini, saya menerapkan berbagai konsep pemrograman dan desain game, termasuk implementasi sistem pemilihan level
-                            dari Easy hingga Very Hard, yang memberikan variasi tantangan bagi pemain.
-                        </p>
-                        <a class="font-medium text-base text-primary hover:text-navtext" href="https://scratch.mit.edu/projects/861804412/" target="_blank">Coba Disini</a
-            >
-          </div>
-          <div class="mb-12 p-4 md:w-1/2">
-            <div class="rounded-md shadow-md overflow-hidden">
-              <img
-                src="dist/img/portfolio/Webdes_pulokalapa.png"
-                alt="webdes_pulokalapa"
-                width="w-full"
-              />
+                    <div>
+                        <label for="message" class="font-medium">Pesan</label>
+                        <textarea id="message" name="message" rows="5" required class="field"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-dark btn-lg">Tulis di email</button>
+                    <p class="text-soft">Tombol ini membuka aplikasi email Anda dengan pesan yang sudah terisi.</p>
+                </form>
             </div>
-            <h3 class="font-semibold text-xl text-dark mt-5 mb-3">
-              Website Desa Pulokalapa
-            </h3>
-            <p class="font-medium text-base text-secondary">
-              Website Desa Pulokalapa merupakan proyek pengembangan web yang
-              saya buat untuk mendukung digitalisasi administrasi dan informasi
-              desa. Website ini menampilkan berbagai data desa seperti profil
-              desa, berita, data penduduk, UMKM, sejarah desa, hingga kontak
-              yang dapat diakses masyarakat secara mudah. Pengembangan dilakukan
-              menggunakan HTML, CSS, PHP, dan MySQL, dengan fitur CRUD dinamis
-              untuk memudahkan pengelolaan konten oleh admin desa.
-            </p>
-            <a
-              class="font-medium text-base text-primary hover:text-navtext"
-              href="https://pulokalapa.com"
-              target="_blank"
-              >Coba Disini</a
-            >
-          </div>
-          <div class="mb-12 p-4 md:w-1/2">
-            <div class="rounded-md shadow-md overflow-hidden">
-              <img
-                src="dist/img/portfolio/lpm_unsika_portofolio.png"
-                alt="rfid_doorlock"
-                class="w-full"
-              />
-            </div>
-            <h3 class="font-semibold text-xl text-dark mt-5 mb-3">
-              RFID Door Lock Management System
-            </h3>
-            <p class="font-medium text-base text-secondary">
-              Full-stack IoT application for secure room access management.
-              Developed using React.js, Express.js, MySQL, ESP32, and ESP32-CAM
-              with RFID authentication, automatic image capture, real-time
-              monitoring, and access log management.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- Portfolio Section End -->
-
-    <!-- Skills Section Start -->
-    <section id="skills" class="pt-36 pb-32 bg-latar">
-      <div class="container">
-        <div class="w-full px-4">
-          <div class="max-w-xl mx-auto text-center mb-16">
-            <h4 class="font-semibold text-lg text-primary">Skills</h4>
-            <h2 class="font-bold text-dark text-3xl mb-4">Keahlian Saya</h2>
-          </div>
-        </div>
-
-        <div class="flex flex-wrap xl:w-9/12 md:w-9/12 mx-auto">
-          <div class="w-full px-4 lg:w-1/2 xl:w-1/3">
-            <div
-              class="bg-white rounded-xl shadow-lg overflow-hidden hover:bg-primary hover:text-white transition-all duration-300 hover-effect mb-10"
-            >
-              <img
-                src="dist/img/skills/pm.png"
-                alt="Project Management"
-                class="w-full"
-              />
-              <div class="py-8 px-6 flex items-center justify-center">
-                <div class="font-semibold text-xl text-dark text-content">
-                  Project Management
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="w-full px-4 lg:w-1/2 xl:w-1/3">
-            <div
-              class="bg-white rounded-xl shadow-lg overflow-hidden hover:bg-primary hover:text-white transition-all duration-300 hover-effect mb-10"
-            >
-              <img
-                src="dist/img/skills/cc.png"
-                alt="Cloud Computing"
-                class="w-full"
-              />
-              <div class="py-8 px-6 flex items-center justify-center">
-                <div
-                  class="font-semibold text-xl text-dark text-content text-justify"
-                >
-                  Cloud Computing
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="w-full px-4 lg:w-1/2 xl:w-1/3">
-            <div
-              class="bg-white rounded-xl shadow-lg overflow-hidden hover:bg-primary hover:text-white transition-all duration-300 hover-effect mb-10"
-            >
-              <img
-                src="dist/img/skills/wd.png"
-                alt="Web Development"
-                class="w-full"
-              />
-              <div class="py-8 px-6 flex items-center justify-center">
-                <div
-                  class="font-semibold text-xl text-dark text-content text-justify"
-                >
-                  Web Development
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- Skills Section End -->
-
-    <!-- Contact Section Start -->
-    <section id="contact" class="pt-36 pb-32">
-      <div class="container">
-        <div class="w-full px-4">
-          <div class="max-w-xl mx-auto text-center mb-16">
-            <h4 class="font-semibold text-lg text-primary">Contact</h4>
-            <h2 class="font-bold text-dark text-3xl mb-4">Hubungi Saya</h2>
-            <p class="font-medium text-md text-secondary">
-              Jika Anda memiliki pertanyaan, ingin mendiskusikan proyek, atau
-              membutuhkan informasi lebih lanjut, jangan ragu untuk menghubungi
-              saya. Saya siap membantu dan memberikan solusi terbaik sesuai
-              dengan kebutuhan Anda.
-            </p>
-          </div>
-        </div>
-
-        <form>
-          <div class="w-full lg:w-2/3 lg:mx-auto">
-            <div class="w-full px-4 mb-8">
-              <label for="name" class="text-base font-bold text-primary"
-                >Nama</label
-              >
-              <input
-                type="name"
-                id="name"
-                class="w-full bg-slate-200 text-dark p-3 rounded-md focus:outline-none focus:ring-primary focus:ring-1 focus:border-primary"
-              />
-            </div>
-            <div class="w-full px-4 mb-8">
-              <label for="email" class="text-base font-bold text-primary"
-                >Email</label
-              >
-              <input
-                type="email"
-                id="email"
-                class="w-full bg-slate-200 text-dark p-3 rounded-md focus:outline-none focus:ring-primary focus:ring-1 focus:border-primary"
-              />
-            </div>
-            <div class="w-full px-4 mb-8">
-              <label for="message" class="text-base font-bold text-primary"
-                >Pesan</label
-              >
-              <textarea
-                type="message"
-                id="message"
-                class="w-full bg-slate-200 text-dark p-3 rounded-md focus:outline-none focus:ring-primary focus:ring-1 focus:border-primary h-32"
-              ></textarea>
-            </div>
-            <div class="w-full px-4">
-              <button
-                class="text-base font-semibold text-white bg-primary py-3 px-8 rounded-full w-full hover:opacity-80 hover:shadow-lg transition duration-500"
-              >
-                Kirim
-              </button>
-            </div>
-          </div>
-        </form>
-      </div>
-    </section>
-    <!-- Contact Section End -->
+        </section>
+        <!-- Contact Section End -->
+    </main>
 
     <!-- Footer Start -->
-    <footer class="bg-primary pt-24 pb-12">
-      <div class="container">
-        <div class="flex flex-wrap">
-          <div class="w-full px-4 mb-12 text-slate-300 font-medium md:w-1/3">
-            <h2 class="font-bold text-4xl text-white mb-5">Bhanu Azizi</h2>
-            <h3 class="font-bold text-2xl mb-2">Hubungi Saya</h3>
-            <p>bhanuazizi0407@gmail.com</p>
-            <p>Bekasi, Jawa barat.</p>
-          </div>
-          <div class="w-full px-4 mb-12 md:w-1/3">
-            <h3 class="font-semibold text-xl text-white mb-5">
-              Kategori Tulisan
-            </h3>
-            <ul class="text-slate-300">
-              <li>
-                <a href="#" class="inline-block text-base hover:text-latar mb-3"
-                  >Programming</a
-                >
-              </li>
-              <li>
-                <a href="#" class="inline-block text-base hover:text-latar mb-3"
-                  >Teknologi</a
-                >
-              </li>
-              <li>
-                <a href="#" class="inline-block text-base hover:text-latar mb-3"
-                  >Gaya Hidup</a
-                >
-              </li>
-            </ul>
-          </div>
-
-          <div class="w-full px-4 mb-12 md:w-1/3">
-            <h3 class="font-semibold text-xl text-white mb-5">Tautan</h3>
-            <ul class="text-slate-300">
-              <li>
-                <a
-                  href="#home"
-                  class="inline-block text-base hover:text-latar mb-3"
-                  >Beranda</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#about"
-                  class="inline-block text-base hover:text-latar mb-3"
-                  >Tentang Saya</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#portfolio"
-                  class="inline-block text-base hover:text-latar mb-3"
-                  >Portfolio</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#skills"
-                  class="inline-block text-base hover:text-latar mb-3"
-                  >Skills</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#contact"
-                  class="inline-block text-base hover:text-latar mb-3"
-                  >Contact</a
-                >
-              </li>
-            </ul>
-          </div>
+    <footer class="border-t border-line">
+        <div class="wrap flex flex-wrap gap-x-8 gap-y-2 pb-20 pt-8 text-soft sm:pb-8">
+            <p>Bhanu Azizi, Bekasi, Jawa Barat</p>
+            <p>Dibuat dengan <a class="underline underline-offset-4 hover:text-ink" href="https://tailwindcss.com/" target="_blank" rel="noopener">Tailwind CSS</a></p>
         </div>
-
-        <div class="w-full pt-10 border-t border-latar">
-          <div class="flex items-center justify-center mb-5">
-            <!-- Instagram  -->
-            <a
-              href="https://instagram.com/bhanuazz/"
-              target="_blank"
-              class="w-9 h-9 mr-3 rounded-full flex justify-center items-center border border-slate-300 text-slate-300 hover:border-latar hover:bg-latar hover:text-primary"
-            >
-              <svg
-                role="img"
-                width="20"
-                viewBox="0 0 24 24"
-                xmlns="http://www.w3.org/2000/svg"
-                class="fill-current"
-              >
-                <title>Instagram</title>
-                <path
-                  d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"
-                />
-              </svg>
-            </a>
-                        <!-- Email -->
-                        <a href="mailto:bhanuazizi0407@gmail.com" target="_blank" class="w-9 h-9 mr-3 rounded-full flex justify-center items-center border border-slate-300 text-slate-300 hover:border-latar hover:bg-latar hover:text-primary">
-                            <svg role="img" width="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="fill-current">
-                <title>Gmail</title>
-                <path
-                  d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"
-                />
-              </svg>
-                        </a>
-                        <!-- Linkedin -->
-                        <a href="https://linkedin.com/in/bhanuazizi/" target="_blank" class="w-9 h-9 mr-3 rounded-full flex justify-center items-center border border-slate-300 text-slate-300 hover:border-latar hover:bg-latar hover:text-primary">
-                            <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="25" viewBox="0 0 30 30" class="fill-current">
-                <title>Linkedin</title>
-                <path
-                  d="M24,4H6C4.895,4,4,4.895,4,6v18c0,1.105,0.895,2,2,2h18c1.105,0,2-0.895,2-2V6C26,4.895,25.105,4,24,4z M10.954,22h-2.95 v-9.492h2.95V22z M9.449,11.151c-0.951,0-1.72-0.771-1.72-1.72c0-0.949,0.77-1.719,1.72-1.719c0.948,0,1.719,0.771,1.719,1.719 C11.168,10.38,10.397,11.151,9.449,11.151z M22.004,22h-2.948v-4.616c0-1.101-0.02-2.517-1.533-2.517 c-1.535,0-1.771,1.199-1.771,2.437V22h-2.948v-9.492h2.83v1.297h0.04c0.394-0.746,1.356-1.533,2.791-1.533 c2.987,0,3.539,1.966,3.539,4.522V22z"
-                ></path>
-              </svg>
-                        </a>
-                        <!-- Github -->
-                        <a href="https://github.com/BhanuAzizi" target="_blank" class="w-9 h-9 mr-3 rounded-full flex justify-center items-center border border-slate-300 text-slate-300 hover:border-latar hover:bg-latar hover:text-primary">
-                            <svg role="img" width="21" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="fill-current">
-                <title>GitHub</title>
-                <path
-                  d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
-                />
-              </svg>
-                        </a>
-                    </div>
-                    <p class="font-medium text-xs text-slate-300 text-center">
-                        Dibuat oleh
-                        <a href="https://wa.me/6281295275384" target="_blank" class="font-bold text-latar">Bhanu Azizi</a
-            >, menggunakan
-            <a
-              href="https://tailwindcss.com/"
-              target="_blank"
-              class="font-bold text-latar"
-              >Tailwind CSS.</a
-            >
-          </p>
-        </div>
-      </div>
     </footer>
     <!-- Footer End -->
 
+    <!-- Efek interaktif -->
+    <div id="fx-tip" role="status"></div>
+    <dialog id="fx-zoom" aria-label="Gambar diperbesar"><button type="button" aria-label="Tutup gambar"><img alt="" /></button></dialog>
+    <button type="button" id="fx-bugs"></button>
+
     <script src="dist/js/script.js"></script>
-  </body>
+    <script src="dist/js/logos.js"></script>
+    <script src="dist/js/fx.js"></script>
+</body>
+
 </html>
